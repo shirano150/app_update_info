@@ -1,7 +1,7 @@
 {
   "ios": {
-    "latestVersion": "0.1.1",
-    "minRequiredVersion": "0.1.1",
+    "latestVersion": "1.0.0",
+    "minRequiredVersion": "1.0.0",
     "forceUpdate": false,
     "storeUrl": "https://apps.apple.com/app/id6807350642",
     "message": {
