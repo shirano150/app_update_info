@@ -1,0 +1,13 @@
+{
+  "ios": {
+    "latestVersion": "2.0.0",
+    "minRequiredVersion": "2.0.0",
+    "forceUpdate": false,
+    "storeUrl": "https://apps.apple.com/app/id6790679985",
+    "message": {
+      "ko": "새 버전이 출시되었습니다.",
+      "en": "A new version is available.",
+      "ja": "新しいバージョンがリリースされました。"
+    }
+  }
+}
